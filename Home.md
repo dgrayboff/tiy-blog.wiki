@@ -1,1 +1,3 @@
-Welcome to the tiy-blog wiki!
+Welcome to the tiy-blog wiki! 
+
+TIY-Blog Sources on the right.
